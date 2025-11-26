@@ -1,20 +1,24 @@
-
-
-<p align="justify">Meu nome é Tatiane Oliveira e sou Desenvolvedora Full-Stack. Tenho 19 anos e curso Desenvolvimento de Sistemas Multiplataforma na FATEC. Aqui você encontra meus projetos, minhas habilidades e um resumo da minha trajetória na tecnologia.</p>
+<p align="justify">Meu nome é Tatiane Oliveira, tenho 19 anos e sou Desenvolvedora Full-Stack. Curso Desenvolvimento de Sistemas Multiplataforma na FATEC e atuo na criação de soluções tecnológicas que resolvem problemas reais.</p>
 
 **Sobre mim**
 
-<p align="justify">Sou estudante de Desenvolvimento de Sistemas Multiplataforma em São José dos Campos e estudo programação desde 2024, quando iniciei a FATEC e descobri minha paixão por tecnologia. Desde então, venho aprimorando minhas hard skills e soft skills por meio de projetos acadêmicos e experiências práticas.</p>
+<p align="justify">Estudo programação desde 2024, quando descobri minha paixão pela tecnologia. Desde então, venho aprimorando minhas hard e soft skills por meio de projetos práticos em parceria com empresas e startups através da FATEC, adquirindo experiência real no desenvolvimento de soluções de software para o mercado de trabalho.</p>
 
-<p align="justify">Participei de projetos em parceria com empresas e startups, como Helpnei e GSW Software, atuando no desenvolvimento de soluções reais e fortalecendo minhas habilidades técnicas e interpessoais. Essas experiências ampliaram minha visão sobre desenvolvimento de software, trabalho em equipe e resolução de problemas.</p>
-
-<p align="justify">Atualmente faço estágio na HABIT como Desenvolvedora Full-Stack, criando soluções de automação que contribuem para a melhoria dos processos internos. Busco aprender continuamente, aprimorar minhas competências e aproveitar novas oportunidades na área de tecnologia.</p>
+<p align="justify">Atualmente, faço estágio na HABIT como Desenvolvedora Full-Stack, criando soluções de automação que aprimoram processos internos. Estou sempre em busca de aprendizado contínuo, novas oportunidades e desafios que me permitam crescer na área da tecnologia.</p>
 
 ---
 
 ### 📋 Gerenciamento de Tarefas – 3° Semestre 2025.2
 
 O projeto foi proposto pela GSW, que enfrentava problemas no controle de tarefas, comunicação falha, atividades perdidas e atrasos nas entregas. Desenvolvemos um gerenciador de tarefas, uma plataforma web que centraliza equipes, projetos e atividades, permite colaboração em tempo real, oferece quadros Kanban, métricas em dashboard e integração com Google Calendar, facilitando a organização, acompanhamento e comunicação entre os times.
+
+#### 🛠️ Funcionalidades do Sistema
+
+* Gerenciamento de projetos: permite criar, editar e excluir projetos, acompanhando todos os que estão em andamento ou concluídos.
+* Gerenciamento de tarefas: possibilita adicionar, editar, excluir e acompanhar o status das tarefas (pendentes, em desenvolvimento ou concluídas).
+* Gerenciamento de equipes: permite visualizar membros da equipe, adicionar ou remover integrantes e gerenciar permissões.
+* Cadastro e login de usuários: sistema de autenticação que garante acesso seguro aos projetos e tarefas correspondentes a cada usuário.
+* Anexar arquivos e colaboração: possibilita adicionar arquivos às tarefas, facilitando a comunicação e o compartilhamento de informações entre os membros.
 
 **Cargo:** Fullstack
 
@@ -55,9 +59,18 @@ O projeto foi proposto pela GSW, que enfrentava problemas no controle de tarefas
 
 ---
 
+
 ### 📊 Dashboard de Impacto – 2° Semestre 2025.1
 
 O projeto foi proposto pela Helpnei, que não possuía nenhuma ferramenta para visualizar o impacto e os resultados das empresas parceiras dentro da plataforma, contando apenas com uma página inicial sem métricas. Desenvolvemos um Dashboard de Indicadores para monitorar o crescimento das empresas cadastradas, exibir dados estratégicos para patrocinadores e investidores e incluir um sistema de captação de usuários interessados em patrocínio.
+
+#### 🛠️ Funcionalidades do Sistema
+
+* Visualização de indicadores: permite acompanhar dados como número de lojas, usuários impactados e engajamento da plataforma.
+* Distribuição geográfica: mostra, em mapas interativos, onde a plataforma tem maior presença e atuação.
+* Filtragem e análise: possibilita filtrar dados por período, localização ou perfil, facilitando comparações e análises detalhadas.
+* Gerenciamento de usuários e empresas: inclui cadastro de usuários, empresas patrocinadoras e critérios de seleção para patrocínio.
+* Interface responsiva e interativa: oferece gráficos dinâmicos, mapas e páginas intuitivas para melhorar a experiência do usuário e apoiar a tomada de decisão.
 
 **Cargo:** Scrum Master
 
@@ -92,6 +105,7 @@ O projeto foi proposto pela Helpnei, que não possuía nenhuma ferramenta para v
 * **Comunicação:** Conduzi dailys e reuniões, alinhando objetivos e soluções com o time.
 
 ---
+
 
 ### 🏛️ Plataforma de Transparência Legislativa - 1° Semestre 2024.2 
 
